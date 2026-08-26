@@ -8,7 +8,7 @@ A passionate first-year Computer Science undergraduate student at the University
 ### 💻 About Me
 - 🎓 **Education:** B.Sc. in Computer Science at University of Jaffna (1st Year)
 - 💼 **Leadership:** Treasurer of the Computer Society
-- 🚀 **Memberships:** IEEE Student Member
+- 🚀 **Memberships:** IEEE Student Member , AWS Student Builder Group(UOJ) , AWS User Group(Jaffna)
 - 🎯 **Current Focus:** Deepening my knowledge in Data Structures & Algorithms and Advanced Java Programming
 - ✍️ **Interests:** Video Editing, Content Creation (YouTube/TikTok), and Networking
 
