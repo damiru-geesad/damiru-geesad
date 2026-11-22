@@ -1,7 +1,7 @@
 # Hi there, I'm Damiru Geesad! 👋
 ### Computer Science Undergraduate | Tech Enthusiast
 
-A passionate first-year Computer Science undergraduate student at the University of Jaffna. I love exploring new technologies and actively contributing to tech communities. 
+A passionate second-year Computer Science undergraduate student at the University of Jaffna. I love exploring new technologies and actively contributing to tech communities. 
 
 ---
 
