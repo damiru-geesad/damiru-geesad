@@ -6,7 +6,7 @@ A passionate second-year Computer Science undergraduate student at the Universit
 ---
 
 ### 💻 About Me
-- 🎓 **Education:** B.Sc. in Computer Science at University of Jaffna (1st Year)
+- 🎓 **Education:** B.Sc. in Computer Science at University of Jaffna (2nd Year)
 - 💼 **Leadership:** Treasurer of the Computer Society
 - 🚀 **Memberships:** IEEE Student Member , AWS Student Builder Group(UOJ) , AWS User Group(Jaffna)
 - 🎯 **Current Focus:** Deepening my knowledge in Data Structures & Algorithms and Advanced Java Programming
